@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-30T01:08:51Z",
-  "total": 225,
+  "actualizado": "2026-11-30T09:50:50Z",
+  "total": 227,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,30 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "LA CUMBRE",
+      "nombre": "LAUFFER TURKI LUIS AGUSTIN",
+      "edad": "32",
+      "fecha": "28/11/2026",
+      "hora": "22:00:00",
+      "descripcion": "mide 1.75 mts de altura , test blanca , cabellos oscuros cortos",
+      "contacto": "CRIA LA CUMBRE",
+      "telefono": "3548456641",
+      "foto": "https://drive.google.com/open?id=1D0Oz5cHhnUgRJKaIx2foNAElLys-aU_F",
+      "estado": ""
+    },
+    {
+      "localidad": "LA CUMBRE",
+      "nombre": "LAUFFER TURKI LUIS AGUSTIN",
+      "edad": "32",
+      "fecha": "29/11/2026",
+      "hora": "22:00:00",
+      "descripcion": "mide 1.75 mts de altura , test blanca , cabellos oscuros cortos",
+      "contacto": "COMISARIA LA CUMBRE",
+      "telefono": "3548-456641",
+      "foto": "https://drive.google.com/open?id=1VXuoMPdhP6fHU9ImVGDaliFxhByIDZer",
       "estado": ""
     },
     {
