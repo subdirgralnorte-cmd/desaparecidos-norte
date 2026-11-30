@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-29T18:55:16Z",
-  "total": 224,
+  "actualizado": "2026-11-30T01:08:51Z",
+  "total": 225,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "JESUS MARIA",
+      "nombre": "VIVIANA MARCELA PAUTASO",
+      "edad": "54",
+      "fecha": "29/11/2026",
+      "hora": "12:45:00",
+      "descripcion": "contextura delgada, estatura aproximada de 1,75 metros, tez blanca, cabello castaño. Al momento de ausentarse vestía remera corta de color marrón, pantalón tipo bombacha de gaucho color crema y anteojos",
+      "contacto": "COMISARIA JESUS MARIA",
+      "telefono": "351-3946182",
+      "foto": "https://drive.google.com/open?id=1wLOkf_nkgLqXJfCVgCrq89cagYap8vYS",
       "estado": ""
     },
     {
