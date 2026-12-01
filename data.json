@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-30T22:58:59Z",
-  "total": 227,
+  "actualizado": "2026-12-01T11:40:21Z",
+  "total": 228,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "MALVINAS ARGENTINAS",
+      "nombre": "LIENDO CARLOS MIGUEL",
+      "edad": "79",
+      "fecha": "30/11/2026",
+      "hora": "16:00:00",
+      "descripcion": "mide 1,65 mts. de altura, delgado, con barba canosa larga que viste camisa y pantalón de color blanco (tipo frigorífico)",
+      "contacto": "COMISARIA MALVINAS ARGENTINAS",
+      "telefono": "03516363167",
+      "foto": "https://drive.google.com/open?id=1TNe0vpaPWFrMBSehRKXbNRtsIWNZdDFG",
       "estado": ""
     },
     {
