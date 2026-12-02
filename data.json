@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-01T11:40:21Z",
-  "total": 228,
+  "actualizado": "2026-12-02T09:26:00Z",
+  "total": 230,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,30 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "VILLA CARLOS PAZ",
+      "nombre": "CLAUDIO GASTÓN MARTÍNEZ",
+      "edad": "44",
+      "fecha": "29/11/2026",
+      "hora": "18:00:00",
+      "descripcion": "Se entrevista en el lugar a la señora Patricia Elizabeth Tarifa (50), DNI: 18.443.799, Tel. N° 3541-224813, con domicilio en calle San Luis esq. Misiones, Dpto. 1, quien manifiesta que su pareja, el señor CLAUDIO GASTÓN MARTÍNEZ, de 48 años de edad, Tel. N° 11-44009050, militar retirado, domiciliado en calle Pedro Pravaz N° 1415, B° Estorni, localidad de Ezeiza, provincia de Buenos Aires; luego de regresar la señora Tarifa de viaje desde la provincia de Buenos Aires el día 29/11/26 por la noche, perdió contacto con el masculino, no obteniendo ningún tipo de noticia sobre él hasta el día de la fecha. Se activa protocolo de persona desaparecida.",
+      "contacto": "URD PUNILLA",
+      "telefono": "438215",
+      "foto": "https://drive.google.com/open?id=1X8-xcgZfw8Xqof5iOD_CVKojIAGcWEkI",
+      "estado": ""
+    },
+    {
+      "localidad": "CRUZ DEL EJE",
+      "nombre": "Magali Moreno",
+      "edad": "28",
+      "fecha": "1/12/2026",
+      "hora": "0:30:00",
+      "descripcion": "SIN APORTAR",
+      "contacto": "URD CRUZ DEL EJE",
+      "telefono": "+54 9 3516 23-0252",
+      "foto": "https://drive.google.com/open?id=1HXjlwQ14qlO_zPHPZZV2kFWQZxWb3Dq3",
       "estado": ""
     },
     {
