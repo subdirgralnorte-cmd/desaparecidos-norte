@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-02T09:26:00Z",
-  "total": 230,
+  "actualizado": "2026-12-03T11:56:00Z",
+  "total": 231,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "SAN FRANCISCO",
+      "nombre": "MARÍA GUADALUPE BUSTAMANTE",
+      "edad": "12",
+      "fecha": "2/12/2026",
+      "hora": "15:15:00",
+      "descripcion": "Short de color negro, una camiseta mangas cortas de la selección Argentina y zapatillas urbanas de color negro, siendo de contextura física media, de 1.50 metros de altura, tez blanca, cabellos castaños, largos y lacios.",
+      "contacto": "CRIA SAN FRANCISCO",
+      "telefono": "356439646",
+      "foto": "https://drive.google.com/open?id=1jD7aUIw6LQX1SEgMJryZ9PWyaioSPbxe",
       "estado": ""
     },
     {
