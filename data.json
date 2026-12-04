@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-03T11:56:00Z",
-  "total": 231,
+  "actualizado": "2026-12-04T07:36:48Z",
+  "total": 234,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,42 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "SAN FRANCISCO",
+      "nombre": "YAN URIEL JUAREZ",
+      "edad": "12",
+      "fecha": "3/12/2026",
+      "hora": "14:00:00",
+      "descripcion": "delgado, tez trigueña, 1,50 mts de altura, pelo corto oscuro, fue visto por última vez hoy a las 14:00hs con una remera mangas cortas negra, pantalón corto color rojo y zapatillas color negro",
+      "contacto": "CRIA SAN FRANCISCO",
+      "telefono": "3564439646",
+      "foto": "https://drive.google.com/open?id=19KAxzuBl_oOUg5U2u2TGnMDxWJfc2TpQ",
+      "estado": ""
+    },
+    {
+      "localidad": "SAN FRANCISCO",
+      "nombre": "GUADALUPE BUSTAMANTE",
+      "edad": "12",
+      "fecha": "3/12/2026",
+      "hora": "15:10:00",
+      "descripcion": "contextura física media, de 1.50 metros de altura, de tez blanca, cabellos de color negro, largos y lacios. No tiene piercings ni tatuajes. Al momento de irse, vestía una remera corta, de color negro; una calza corta, de color negro y fucsia, y zapatillas de color negro.",
+      "contacto": "CRIA SAN FRANCISCO",
+      "telefono": "3564439646",
+      "foto": "https://drive.google.com/open?id=1CMd2KFS56h6DeecJybIYygapmuuiwodO",
+      "estado": ""
+    },
+    {
+      "localidad": "SAN FRANCISCO",
+      "nombre": "NATALÍ ARIANA TABORDA BANEGA",
+      "edad": "13",
+      "fecha": "3/12/2026",
+      "hora": "15:40:00",
+      "descripcion": "Es de contextura física robusta, de 1.50 metros de altura, de tez blanca, cabellos de color negro, cortos al hombro. No tiene piercings ni tatuajes. Al momento de retirarse, vestía una musculosa de color rosado, un pantalón corto de color negro y zapatillas de color negro.",
+      "contacto": "CRIA SAN FRANCISCO",
+      "telefono": "3564439646",
+      "foto": "https://drive.google.com/open?id=1tpDlkS6DaZFAohPkZdc352GeH41CkrsB",
       "estado": ""
     },
     {
