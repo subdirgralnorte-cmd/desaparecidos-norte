@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-06T19:06:12Z",
-  "total": 234,
+  "actualizado": "2026-12-07T01:09:50Z",
+  "total": 235,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "SAN FRANCISCO",
+      "nombre": "CARIVALI ZURBRIGGEN LOURDES MORENA",
+      "edad": "17",
+      "fecha": "6/12/2026",
+      "hora": "16:15:00",
+      "descripcion": "vestía un short de jean, remera de color claro y ojotas de color blanco con rojo. siendo delgada, de 1.50mts, tez trigueña, pelo cortos y flequillo.",
+      "contacto": "CRIA SAN FRANCISCO",
+      "telefono": "3564-443272",
+      "foto": "https://drive.google.com/open?id=1GpeSvD9yGwrjnNlE9fA_a7SYxgBGQk4x",
       "estado": ""
     },
     {
