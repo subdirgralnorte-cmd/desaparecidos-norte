@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-07T09:50:14Z",
-  "total": 235,
+  "actualizado": "2026-12-07T23:25:44Z",
+  "total": 237,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,30 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "SAN FRANCISCO",
+      "nombre": "LUIS FERNANDO ARIAS",
+      "edad": "58",
+      "fecha": "7/12/2026",
+      "hora": "9:00:00",
+      "descripcion": "visto por última vez a las 09:00hs del día de hoy, vestía un pantalón corto oscuro, remera azul, circula en su bicicleta negra y roja mountain bike Venzo.",
+      "contacto": "CRIA SAN FRANCISCO",
+      "telefono": "3564439646",
+      "foto": "https://drive.google.com/open?id=1iPaYTPHQw2YwjONTY_Vfw6KDqJdZsxTH",
+      "estado": ""
+    },
+    {
+      "localidad": "JUAREZ CELMAN",
+      "nombre": "Vaca Minuet Valentina Ailen",
+      "edad": "25",
+      "fecha": "7/12/2026",
+      "hora": "17:00:00",
+      "descripcion": "DELGADA, 1,60 MTS DE ALTURA, CABELLO NEGRO TEZ TRIGUEÑA",
+      "contacto": "COMISARIA JUAREZ CELMAN",
+      "telefono": "0351152842004",
+      "foto": "https://drive.google.com/open?id=1DzTH-F-2FuDhS7BYc3jB0tjozkOd_y2q",
       "estado": ""
     },
     {
