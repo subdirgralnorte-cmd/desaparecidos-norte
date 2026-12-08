@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-07T23:25:44Z",
-  "total": 237,
+  "actualizado": "2026-12-08T08:27:52Z",
+  "total": 244,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,90 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "FREYRE",
+      "nombre": "JEREMÍAS LUIS CORONEL",
+      "edad": "17",
+      "fecha": "7/12/2026",
+      "hora": "18:00:00",
+      "descripcion": "El mismo vestía pantalón corto gris y remera color blanca. Siendo de contextura física delgada, de 170cm aprox. pesa 55 kg, tez trigueña, cabello ondulado, sin tatuajes visibles.",
+      "contacto": "SUBCRIA FREYRE",
+      "telefono": "3564 505416",
+      "foto": "https://drive.google.com/open?id=1h4T7-PAYMwzVDx2N7JmMhTe0Lq1B7Bjo",
+      "estado": ""
+    },
+    {
+      "localidad": "VILLA DE LAS ROSAS",
+      "nombre": "RAUL EMANUEL PACHECO",
+      "edad": "31",
+      "fecha": "5/12/2026",
+      "hora": "7:00:00",
+      "descripcion": "mide 1.70 aproximadamente contextura  fisica robusta, pelo corto color negro, tatuajes y viste una campera de color verde , pantalon color veige y zapatillas claras y gorra rosa",
+      "contacto": "CRIA VILLA DE LAS ROSAS, DUAR",
+      "telefono": "3544 494301",
+      "foto": "https://drive.google.com/open?id=1zuKj2mTv3Hp3JOU5Ui-EISZ_tJOBwTwb",
+      "estado": ""
+    },
+    {
+      "localidad": "VILLA DE LAS ROSAS",
+      "nombre": "FERNÁNDEZ ROBERTO",
+      "edad": "64",
+      "fecha": "5/12/2026",
+      "hora": "7:00:00",
+      "descripcion": "mide 1.79 mts aproximadamente,  robusto, pelo corto entrecano viste una campera azul, pantalon deportivo azul y zapatillas  gris",
+      "contacto": "CRIA VILLA DE LAS ROSAS, DUAR",
+      "telefono": "3544 494301",
+      "foto": "https://drive.google.com/open?id=1qD4HPvy77MADNj_SsKx5KJ5YRkFr3nm4",
+      "estado": ""
+    },
+    {
+      "localidad": "VILLA DE LAS ROSAS",
+      "nombre": "CALDERON PEDRO",
+      "edad": "65",
+      "fecha": "5/12/2026",
+      "hora": "7:00:00",
+      "descripcion": "mide 1.70 aprox. contextura robusta, pelo corto entrecano viste una campera color azul con negro, jean azul y zapatillas  color negra",
+      "contacto": "CRIA VILLA DE LAS ROSAS, DUAR",
+      "telefono": "3544 494301",
+      "foto": "https://drive.google.com/open?id=1axhJJCJjFZ09GiZ5To9Ft9E_qXiKv50Y",
+      "estado": ""
+    },
+    {
+      "localidad": "VILLA DE LAS ROSAS",
+      "nombre": "ZEVALLES  CARLOS MAXIMILIANO",
+      "edad": "38",
+      "fecha": "5/12/2026",
+      "hora": "7:00:00",
+      "descripcion": "mide 1.70 aprox, contextura  fisica delgada, pelo corto castaño oscuro viste una campera verde oscura, pantalon negro deportivo, zapatillas negras con blanca y sombrero color claro",
+      "contacto": "CRIA VILLA DE LAS ROSAS, DUAR",
+      "telefono": "3544 494301",
+      "foto": "https://drive.google.com/open?id=1EY6Ge2TgjMxSXwQy89_7cfeIRHu10OOm",
+      "estado": ""
+    },
+    {
+      "localidad": "VILLA DE LAS ROSAS",
+      "nombre": "CALDERON ALEXIS MARTIN",
+      "edad": "38",
+      "fecha": "5/12/2026",
+      "hora": "7:00:00",
+      "descripcion": "mide 1.55 de altura contextura robusta, pelo corto negro varios tatuajes viste un buzo gris con capucha, pantalón deportivo azul, zapatillas color gris y anteojos recetados",
+      "contacto": "CRIA VILLA DE LAS ROSAS, DUAR",
+      "telefono": "3544 494301",
+      "foto": "https://drive.google.com/open?id=1H1HwBvfqrxiotdOvyCY9TMkEaOKHdbwu",
+      "estado": ""
+    },
+    {
+      "localidad": "VILLA DE LAS ROSAS",
+      "nombre": "FLORES NESTOR",
+      "edad": "64",
+      "fecha": "5/12/2026",
+      "hora": "7:00:00",
+      "descripcion": "contextura robusta mide 1.57 aprox. pelo canoso y viste chaleco rojo y pantalon marron claro, zapatillas  negras",
+      "contacto": "CRIA VILLA DE LAS ROSAS",
+      "telefono": "3544 494301",
+      "foto": "https://drive.google.com/open?id=1LMcBy0yBWpieokmsjcvz6GnDtBK2Wd-T",
       "estado": ""
     },
     {
