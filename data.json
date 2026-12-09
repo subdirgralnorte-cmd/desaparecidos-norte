@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-09T05:09:19Z",
-  "total": 244,
+  "actualizado": "2026-12-09T18:57:10Z",
+  "total": 245,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "SAN FRANCISCO",
+      "nombre": "JONATAN LUCIANO VELEZ",
+      "edad": "15",
+      "fecha": "8/12/2026",
+      "hora": "21:00:00",
+      "descripcion": "contextura delgado, tez trigueña, 1,60 mts. de estatura, cabello corto ondulado, castaño oscuro. Vestía una musculosa color Negra, con una estampa de Chicago Bulls en la espalda, un pantalón corto color Marrón, con franjas negras en los laterales, y zapatillas color Negro deportivas, el menor se habría retirado sin autorización el día de ayer a las 21:00hs.",
+      "contacto": "COMISARIA SAN FRANCISCO",
+      "telefono": "3564337418",
+      "foto": "https://drive.google.com/open?id=12McOobJLfrUkSzKi8fB-p7zqZ4p2UGTS",
       "estado": ""
     },
     {
