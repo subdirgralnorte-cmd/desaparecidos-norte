@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-09T18:57:10Z",
-  "total": 245,
+  "actualizado": "2026-12-10T08:08:28Z",
+  "total": 248,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,42 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "CASA GRANDE",
+      "nombre": "VOMERO MONZÓN MAGALI",
+      "edad": "19",
+      "fecha": "9/12/2026",
+      "hora": "23:59:00",
+      "descripcion": "viste, buzo color negro, tipo canguro con letras blancas, pantalón negro, mochila celeste, cabello largo color caoba, robusta 1,70mt de estatura.",
+      "contacto": "CASA GRANDE",
+      "telefono": "3548-555771",
+      "foto": "https://drive.google.com/open?id=1gK8rXYES3BM7GGC9kXta4D7otpfcwVfl",
+      "estado": ""
+    },
+    {
+      "localidad": "villa de soto",
+      "nombre": "sofia diaz",
+      "edad": "18",
+      "fecha": "9/12/2026",
+      "hora": "22:40:00",
+      "descripcion": "no aporta",
+      "contacto": "personal de investigación",
+      "telefono": "3513 14-5825",
+      "foto": "https://drive.google.com/open?id=1jRWOlVud3Xxjh-_mY_NhMSNxK9Tw7-TM",
+      "estado": ""
+    },
+    {
+      "localidad": "CIUDAD DE MI ESPERANZA",
+      "nombre": "SUAREZ AMERICO ELIAS",
+      "edad": "26",
+      "fecha": "7/12/2026",
+      "hora": "16:40:00",
+      "descripcion": "REMERA GRIS, PANTALON NEGRO, ZAPATILLAS NEGRAS, MIDE 1.80 TRIGUEÑO, TATUAJE EN CABEZA Y CARA",
+      "contacto": "CAP MALVINAS ARGENTINAS",
+      "telefono": "3516557259",
+      "foto": "https://drive.google.com/open?id=10slbNfgMVyZAYIiozd0Lsml6oqu_mt_c",
       "estado": ""
     },
     {
