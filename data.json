@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-11T01:31:28Z",
-  "total": 248,
+  "actualizado": "2026-12-11T17:04:31Z",
+  "total": 250,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,30 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "EL ARAÑADO",
+      "nombre": "JUAREZ BERENICE YUTINE",
+      "edad": "24",
+      "fecha": "11/12/2026",
+      "hora": "10:00:00",
+      "descripcion": "DESCONOCE VESTIMENTA. TEZ TRIGUEÑA PELO CORTO COLOR MARRON OSCURO, OJOS MARRON OSCURO.",
+      "contacto": "DESTACAMENTO EL ARAÑADO",
+      "telefono": "3533686643",
+      "foto": "https://drive.google.com/open?id=1P3iHPXaDu5DVnPA7bPBLxgMJ8e78Kzg2",
+      "estado": ""
+    },
+    {
+      "localidad": "JESUS MARIA",
+      "nombre": "González Javier",
+      "edad": "23",
+      "fecha": "11/12/2026",
+      "hora": "4:40:00",
+      "descripcion": "CAMPERA ROJA DEPORTIVA Y UN PANTALON NEGRO DEPORTIVO",
+      "contacto": "COMISARIA DE JESUS MARIA",
+      "telefono": "3513946182",
+      "foto": "https://drive.google.com/open?id=1iiLBrO3USmj_tB_AYokcg0UccVWGfD_v",
       "estado": ""
     },
     {
