@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-13T00:34:55Z",
-  "total": 250,
+  "actualizado": "2026-12-13T13:50:46Z",
+  "total": 251,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "CARLOS PAZ",
+      "nombre": "GONZALO EMANUEL BARRERA",
+      "edad": "33",
+      "fecha": "11/12/2026",
+      "hora": "23:00:00",
+      "descripcion": "informa que al momento de ausentarse vestía pantalón de color negro, buzo de color gris y zapatillas de color verde oscuro",
+      "contacto": "DIC CARLOS PAZ",
+      "telefono": "428181",
+      "foto": "https://drive.google.com/open?id=1A2sIumMvzeyAGfbESfldtkWOReMAjNCw",
       "estado": ""
     },
     {
