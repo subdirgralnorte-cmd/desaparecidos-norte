@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-13T13:50:46Z",
-  "total": 251,
+  "actualizado": "2026-12-14T04:41:51Z",
+  "total": 252,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "SAN FRANCISCO",
+      "nombre": "Pacheco Maximo",
+      "edad": "23",
+      "fecha": "13/12/2026",
+      "hora": "6:00:00",
+      "descripcion": "VESTIMENTA NO RECUERDA -  Este es de contextura media, altura aprox 1,60 mt, piel trigueña, cabello oscuro, bien corto, tatuaje en la nuca con el nombre de su hija “Juana”,Circulaba en una bicicleta mountain bike de color negra y azul.",
+      "contacto": "CRIA SAN FRANCISCO",
+      "telefono": "3564443272",
+      "foto": "https://drive.google.com/open?id=1-Y98ey1SptZ5EHpZRRZAkPFYCKEYJTQP",
       "estado": ""
     },
     {
