@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-14T04:41:51Z",
-  "total": 252,
+  "actualizado": "2026-12-14T21:42:03Z",
+  "total": 255,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,42 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "PORTEÑA",
+      "nombre": "LUISANA YASMIN SOLEDAD",
+      "edad": "20",
+      "fecha": "14/12/2026",
+      "hora": "14:30:00",
+      "descripcion": "Se desconoce vestimenta. La misma es de contextura física delgada, mide 1,70mts de altura, tez blanca, ojos color marrón, cabellos largos color negro.",
+      "contacto": "SUB CRIA PORTEÑA",
+      "telefono": "3564 201111",
+      "foto": "https://drive.google.com/open?id=17_qj7KFs6b8XLkl0C-OLit-yTyhNcaib",
+      "estado": ""
+    },
+    {
+      "localidad": "Las Arrias",
+      "nombre": "Norma Beatris Mieres",
+      "edad": "51",
+      "fecha": "14/12/2026",
+      "hora": "9:30:00",
+      "descripcion": "Pantalón corto rojo, zapatillas color negro y remera blanca",
+      "contacto": "Comisaria las arrias",
+      "telefono": "3522493900",
+      "foto": "https://drive.google.com/open?id=1U1otQKwkeAbW2YWlur3C69Gqi3Qy1zGl",
+      "estado": ""
+    },
+    {
+      "localidad": "RIO CEBALLOS",
+      "nombre": "NADIA MOYANO",
+      "edad": "26",
+      "fecha": "13/12/2026",
+      "hora": "23:30:00",
+      "descripcion": "vestía pantalón negro y campera negra; es de contextura delgada y cutis trigueño",
+      "contacto": "CRIA DE RIO CEBALLOS, BIRGADA DE INVESTIGACIONES",
+      "telefono": "3543572946",
+      "foto": "https://drive.google.com/open?id=13uKF0LCbnwGD-NJfJUmldTFEVuEi1bIA",
       "estado": ""
     },
     {
