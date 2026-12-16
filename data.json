@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-15T15:45:05Z",
-  "total": 255,
+  "actualizado": "2026-12-16T07:30:22Z",
+  "total": 257,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,30 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "SAN FRANCISCO",
+      "nombre": "MARCOS EZEQUIEL SANTILLÁN",
+      "edad": "28",
+      "fecha": "13/12/2026",
+      "hora": "19:30:00",
+      "descripcion": "vestía un pantalón cargo largo beige, una chomba clarita, y unas zapatillas urbanas blancas/ Es de contextura física delgada, 1.70 mts de altura, tez blanca, cabello corto castaño claro, usa anteojos y tiene un tatuaje en su cuello que dice “Genaro”, uno en el brazo izquierdo cara de una mujer, y en el antebrazo derecho que dice “Carolina”, y una cicatriz debajo de su cachete izquierdo.",
+      "contacto": "CRIA SAN FRANCISCO",
+      "telefono": "3564439646",
+      "foto": "https://drive.google.com/open?id=1MqyFfbtk3cNOB2U1Md6usm28m8mOWP_3",
+      "estado": ""
+    },
+    {
+      "localidad": "VILLA CARLOS PAZ",
+      "nombre": "Ariana Flores",
+      "edad": "25",
+      "fecha": "15/12/2026",
+      "hora": "17:50:00",
+      "descripcion": "Femenina vestía vestido color negro deportivo, gorra color negra de contextura robusta de 1,55 aprox de altura",
+      "contacto": "CAP VILLA CARLOS PAZ",
+      "telefono": "3.513.949.247",
+      "foto": "https://drive.google.com/open?id=1l0mGEI5NfoSJyR6OhHxe9BOBnn8llo4R",
       "estado": ""
     },
     {
