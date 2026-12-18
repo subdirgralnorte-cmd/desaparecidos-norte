@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-18T01:41:10Z",
-  "total": 258,
+  "actualizado": "2026-12-18T07:14:59Z",
+  "total": 259,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "Villa del Totoral",
+      "nombre": "Cabrera Nicolas",
+      "edad": "12",
+      "fecha": "18/12/2026",
+      "hora": "19:00:00",
+      "descripcion": "Remera blanca, pantalon azul, mochila verde, mide 1,50 aprox, contextura fisica mediana",
+      "contacto": "Cria VIlla del Totoral, CAP Totoral, Bomberos Totoral.",
+      "telefono": "03524473689",
+      "foto": "https://drive.google.com/open?id=1fsCvNVcplENvS9IRJq6gb1Q--ygGZNcc",
       "estado": ""
     },
     {
