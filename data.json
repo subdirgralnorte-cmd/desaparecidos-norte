@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-18T22:29:14Z",
-  "total": 259,
+  "actualizado": "2026-12-19T01:35:21Z",
+  "total": 261,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,30 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "COSQUIN",
+      "nombre": "NAHIR MADELEINE PONCE",
+      "edad": "18",
+      "fecha": "17/12/2026",
+      "hora": "19:30:00",
+      "descripcion": "Vestía top rojo, biker negro, Crocs crema y pelo en cola alta.",
+      "contacto": "COSQUIN",
+      "telefono": "3548458160",
+      "foto": "https://drive.google.com/open?id=1cJnTJWMihOOhuQWcTZ0KhmRID6fJKfPh",
+      "estado": ""
+    },
+    {
+      "localidad": "JESUS MARIA",
+      "nombre": "Aldair Ignacio Cruz",
+      "edad": "19",
+      "fecha": "18/12/2026",
+      "hora": "3:00:00",
+      "descripcion": "REMERA BLANCA, JOGGINS COLOR AZUL CON LINEA DE COLOR A LOS COSTADOS Y GORRA BLANCA CON LA SIGLA AFA. Aporta fisonomía de 1,80 de alto aproximadamente, contextura delgada",
+      "contacto": "CAP JESUS MARIA",
+      "telefono": "3513951358",
+      "foto": "https://drive.google.com/open?id=1iJE3LmEjJoPzAfB4PgOroT7GkVSZAB_o",
       "estado": ""
     },
     {
