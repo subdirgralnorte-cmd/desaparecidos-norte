@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-20T02:06:44Z",
-  "total": 261,
+  "actualizado": "2026-12-20T07:59:40Z",
+  "total": 262,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "VILLA CURA BROCHERO",
+      "nombre": "AARON QUIROGA",
+      "edad": "13",
+      "fecha": "20/12/2026",
+      "hora": "1:45:00",
+      "descripcion": "REMERA COLOR NEGRA , UNA BERMUDA COLOR NEGRA GORRA CON VISERA COLOR NEGRA , ZAPATILLAS TIPO BITITA COLOR ROJA Y BLANCA ,ESWTATURA BAJA  DE APROX. 1,60 MTS. DE ALTURA CONTEXTURA FISICA ROBUSTA , TEZ TRIGUEÑA, PELO CORTO CASTAÑOCON UN ARO TIPO DIAMANTE EN LA OREJA IZQUIERDA Y UNA CICATRIZ EN EL POMULO DERECHO",
+      "contacto": "CRIA. VILLA CURA BROCHERO, PATRULLA PREVENTIVA DE ZONA Nª 1 , DUAR SAN ALBERTO",
+      "telefono": "3544-476277",
+      "foto": "https://drive.google.com/open?id=1gT-KqidTMoRKZPvpJXQWl8I87wBOVVql",
       "estado": ""
     },
     {
