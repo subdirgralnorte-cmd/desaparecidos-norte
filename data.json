@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-21T23:17:32Z",
-  "total": 262,
+  "actualizado": "2026-12-22T03:58:44Z",
+  "total": 263,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "RIO CEBALLOS",
+      "nombre": "Mercedes Guido Gonzalez",
+      "edad": "82",
+      "fecha": "21/12/2026",
+      "hora": "5:00:00",
+      "descripcion": "vestía camisa a cuadros azul, jogging azul y zapatillas negras (padece de  demencia senil),",
+      "contacto": "COMISARIA DE RIO CEBALLOS",
+      "telefono": "3543 57-2946",
+      "foto": "https://drive.google.com/open?id=1qqNWlki-5KphmsMWmyOjkgsShk3XjuHX",
       "estado": ""
     },
     {
