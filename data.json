@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-26T07:00:03Z",
-  "total": 265,
+  "actualizado": "2026-12-26T14:04:02Z",
+  "total": 266,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "MONTE CRISTO",
+      "nombre": "BARRERA JAVIER",
+      "edad": "35",
+      "fecha": "26/12/2026",
+      "hora": "1:10:00",
+      "descripcion": "EL MISMO MIDE APROX 1,80 CM, DE CONTEXTURA DELGADA, Y TÉS TRIGUEÑA, VESTÍA REMERA NEGRA, PANTALÓN GRIS OSCURO Y ZAPATILLAS BLANCAS. SE DA INICIO A PROTOCOLO DE BÚSQUEDA.",
+      "contacto": "MONTE CRISTO",
+      "telefono": "3512009409- 911",
+      "foto": "https://drive.google.com/open?id=1zs9gYD3YEdxs0n9kNiHdqTdeLq4zraDE",
       "estado": ""
     },
     {
