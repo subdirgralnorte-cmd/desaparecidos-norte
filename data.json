@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-25T20:54:18Z",
-  "total": 264,
+  "actualizado": "2026-12-26T00:55:00Z",
+  "total": 265,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "CRUZ DEL EJE",
+      "nombre": "MARTÍNEZ YOSELIN MAGALI",
+      "edad": "15",
+      "fecha": "25/12/2026",
+      "hora": "1:40:00",
+      "descripcion": "VISTE REMERA BLANCA TIPO TOP SHORT POLLERA MARRÓN, UNAS ZAPATILLAS BLANCAS",
+      "contacto": "CAP CRUZ DEL EJE",
+      "telefono": "3549426755",
+      "foto": "https://drive.google.com/open?id=19D8shF089uD0DkGwA9oeUqWEYk2aO5iU",
       "estado": ""
     },
     {
