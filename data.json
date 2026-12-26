@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-26T18:47:58Z",
-  "total": 266,
+  "actualizado": "2026-12-26T22:29:31Z",
+  "total": 267,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "LA CUMBRE",
+      "nombre": "PEREYRA DEBORA LUDMILA",
+      "edad": "19",
+      "fecha": "26/12/2026",
+      "hora": "17:17:00",
+      "descripcion": "ontextura delgada tez blanca, 1,50 m, cabello  castaño oscuro, ojos marrones, tatuaje en antebrazo izquierdo, falta diente frontal, vestía remera rosa animal print y mochila triangular rojo/negro/verde claro/blanco",
+      "contacto": "LA CUMBRE",
+      "telefono": "3548456641",
+      "foto": "https://drive.google.com/open?id=1Hvd62ARZCr-DgNBTMZ2r9Rv3b0ol8D4D",
       "estado": ""
     },
     {
