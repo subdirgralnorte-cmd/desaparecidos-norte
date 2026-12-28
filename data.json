@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-28T11:10:19Z",
-  "total": 267,
+  "actualizado": "2026-12-28T21:30:11Z",
+  "total": 268,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "JESUS MARIA",
+      "nombre": "LUCIO DAVID CEJAS",
+      "edad": "16",
+      "fecha": "26/12/2026",
+      "hora": "13:00:00",
+      "descripcion": "Desconoce como vestía al momento de retirarse del hospedaje. Es de tez blanca, cabello negro corto, ojos marrones claros, contextura delgada y aproximadamente 1,60 metros de altura. Posee dos piercings en la nariz, una marca de nacimiento con forma de pato a la altura del omoplato izquierdo y una cicatriz abdominal producto de una cirugía de apéndice.",
+      "contacto": "JESUS MARIA",
+      "telefono": "3525426705/ 3525422262",
+      "foto": "https://drive.google.com/open?id=175mZ4JCLc6B-JW5MnBCwpMSRd_BjR_wm",
       "estado": ""
     },
     {
