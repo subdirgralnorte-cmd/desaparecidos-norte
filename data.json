@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-28T21:30:11Z",
-  "total": 268,
+  "actualizado": "2026-12-29T03:56:55Z",
+  "total": 270,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,30 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "VILLA DOLORES",
+      "nombre": "EMIR YANCOVICH",
+      "edad": "1",
+      "fecha": "27/12/2026",
+      "hora": "7:00:00",
+      "descripcion": "-------",
+      "contacto": "AREA DE LA MUJER- DIVISIÓN BRIGADA DE INVESTIGACIONES",
+      "telefono": "03544426416",
+      "foto": "https://drive.google.com/open?id=1-8DC6asvBQuF_N8CSJz1sqpD9ySfiQpn",
+      "estado": ""
+    },
+    {
+      "localidad": "VILLA DOLORES",
+      "nombre": "ROCIO YANCOVICH",
+      "edad": "17",
+      "fecha": "27/12/2026",
+      "hora": "7:00:00",
+      "descripcion": "CONTEXTURA FÍSICA DELGADA DE 1,55 MTS DE ALTURA, CABELLO COLOR CASTAÑO CLARO, CON VESTIDO COLOR CREMA, CAMPERA DE COLOR NEGRO DE HILO Y SANDALIAS NEGRAS.",
+      "contacto": "AREA DE LA MUJER- DIVISIÓN BRIGADA DE INVESTIGACIONES",
+      "telefono": "03544426416",
+      "foto": "https://drive.google.com/open?id=12sRWADZtq4De-HTglh2r7SF1Vg6sY1Tt",
       "estado": ""
     },
     {
