@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-30T15:58:22Z",
-  "total": 272,
+  "actualizado": "2026-12-30T21:57:24Z",
+  "total": 273,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "TRANSITO",
+      "nombre": "LAURENTI HECTOR OSCAR",
+      "edad": "60",
+      "fecha": "23/12/2026",
+      "hora": "11:00:00",
+      "descripcion": "contextura robusta, altura aprox 1,80 mt,  piel trigueña, cabello oscuro corto canoso,   vestimenta, pantalón corto de color blanco y camisa negra y gorra de color negra,",
+      "contacto": "SUBCRIA. DE TRANSITO",
+      "telefono": "3576-457782",
+      "foto": "https://drive.google.com/open?id=1np5Ym7TsvCT4marf0a3puPDmzFjT09O1",
       "estado": ""
     },
     {
