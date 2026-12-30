@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-30T01:16:24Z",
-  "total": 271,
+  "actualizado": "2026-12-30T08:01:11Z",
+  "total": 272,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "SAN FRANCISCO",
+      "nombre": "ALLENDE GONZALO ANDRES",
+      "edad": "27",
+      "fecha": "8/12/2026",
+      "hora": "17:30:00",
+      "descripcion": "vestia chomba color blanco, pantalón deportivo turquesa, zapatillas color gris.",
+      "contacto": "COMISARIA SAN FRANCISCO",
+      "telefono": "3564443272",
+      "foto": "https://drive.google.com/open?id=1HtBWOsAvYTG5PUBtXn9OuNp-kCYe_ITS",
       "estado": ""
     },
     {
