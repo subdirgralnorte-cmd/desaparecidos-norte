@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-29T19:59:52Z",
-  "total": 270,
+  "actualizado": "2026-12-30T01:16:24Z",
+  "total": 271,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "SAN FRANCSICO",
+      "nombre": "Germán Ezequiel Gallegos",
+      "edad": "30",
+      "fecha": "26/12/2026",
+      "hora": "16:30:00",
+      "descripcion": "El mismo es de contextura física delgada; de 1.60 metros de altura aproximadamente; de tez trigueña;  cabellos cortos de color negro; tiene un tatuaje del escudo de River en su espalda y el nombre “Samuel” tatuado en la parte superior de una de sus manos; no tiene piercings ni ninguna marca o cicatriz particular. Al momento de retirarse vestía sandalias de color gris, marca “Nike”, con cinta ancha; una bermuda de jean, de color celeste clarito, y no vestía prenda superior, aunque llevaba una en su mano, desconociéndose sus características.",
+      "contacto": "COMISARIA SAN FRANCISCO",
+      "telefono": "3564-439646",
+      "foto": "https://drive.google.com/open?id=13Jh7cKhpGd7YJoLvriel2gfggZRvTQ8S",
       "estado": ""
     },
     {
