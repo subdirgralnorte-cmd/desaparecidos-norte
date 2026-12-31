@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-30T21:57:24Z",
-  "total": 273,
+  "actualizado": "2026-12-31T02:22:26Z",
+  "total": 275,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,30 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "UNQUILLO",
+      "nombre": "SAINE CRISTIAN ALBERTO",
+      "edad": "50",
+      "fecha": "30/12/2026",
+      "hora": "8:30:00",
+      "descripcion": "vestía con pantalón y remera Blanca, desconoce lugares donde podría estar",
+      "contacto": "CRIA DE UNQUILLO",
+      "telefono": "3543487950/51",
+      "foto": "https://drive.google.com/open?id=1PQFsgJ9LKEvT86mjCdl4pKmILr7sxQc9",
+      "estado": ""
+    },
+    {
+      "localidad": "MORTEROS",
+      "nombre": "SALGADO LAURA DANIELA",
+      "edad": "46",
+      "fecha": "30/12/2026",
+      "hora": "7:00:00",
+      "descripcion": "posee una altura de 1,66, contextura física mediana, tez trigueña, ojos negros y cabello negro, ondulado, de largo por debajo de los hombros. Presenta una cicatriz entre las cejas, un tatuaje de una mariposa de colores en el hombro derecho y otro de rosas en el tobillo.",
+      "contacto": "COMISARIA MORTEROS",
+      "telefono": "3562 416161",
+      "foto": "https://drive.google.com/open?id=13inAT31X1Zplbabq1xkF57BnquKxnEC9",
       "estado": ""
     },
     {
