@@ -1,6 +1,6 @@
 {
-  "actualizado": "2027-01-02T07:04:58Z",
-  "total": 275,
+  "actualizado": "2027-01-02T14:24:58Z",
+  "total": 277,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,30 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "VILLA CARLOS PAZ",
+      "nombre": "MARIO ALBERTO PÉREZ ROTEA",
+      "edad": "51",
+      "fecha": "1/01/2027",
+      "hora": "22:45:00",
+      "descripcion": "NO APORTA VESTIMENTA, TEZ TRIGUEÑA Y CABELLO CORTO",
+      "contacto": "BRIGADA DE INVESTIGACIONES PUNILLA",
+      "telefono": "3541438215",
+      "foto": "https://drive.google.com/open?id=1bAn0wgNWbnLIoFj9GYLD8sQQ9LZ4-af1",
+      "estado": ""
+    },
+    {
+      "localidad": "VILLA CARLOS PAZ",
+      "nombre": "MARIO ALBERTO PÉREZ ROTEA",
+      "edad": "50",
+      "fecha": "1/01/2027",
+      "hora": "22:00:00",
+      "descripcion": "NO APORTA",
+      "contacto": "DGIC PUNILLA",
+      "telefono": "3541-438215",
+      "foto": "https://drive.google.com/open?id=1AAWcVOCwUjtEv7H9ayXZNrn_QyiihAHk",
       "estado": ""
     },
     {
