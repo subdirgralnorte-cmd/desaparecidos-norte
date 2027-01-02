@@ -1,6 +1,6 @@
 {
-  "actualizado": "2027-01-02T14:24:58Z",
-  "total": 277,
+  "actualizado": "2027-01-02T19:35:33Z",
+  "total": 278,
   "registros": [
     {
       "localidad": "VILLA GIARDINO",
@@ -12,6 +12,18 @@
       "contacto": "Cria Villa Giardino",
       "telefono": "03548- 491262.                                    No Saben",
       "foto": "",
+      "estado": ""
+    },
+    {
+      "localidad": "COSQUÍN",
+      "nombre": "GASTÓN ARIEL SOLÍS",
+      "edad": "33",
+      "fecha": "2/01/2027",
+      "hora": "14:10:00",
+      "descripcion": "Gastón Andrés Solis de (33) quien tiene esquizofrenia.  aportando vestimenta y filiaciones vestía de remera azul mangas cortas, jeans azul zapatillas negras y amarillas (Pumas).",
+      "contacto": "COSQUÍN",
+      "telefono": "3541458160",
+      "foto": "https://drive.google.com/open?id=15JNz5wJUF7FrzY5j9ls3rL9OHrTHUQDp",
       "estado": ""
     },
     {
